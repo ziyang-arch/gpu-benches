@@ -23,6 +23,9 @@ $(PREFIX)/run_constant_ai: run_constant_ai.cu Makefile
 $(PREFIX)/run_constant_ai_tflops: run_constant_ai_tflops.cu Makefile
 	$(NVCC) $(NVCCFLAGS) $(INCLUDES) -o $@ $< $(LDFLAGS)
 
+$(PREFIX)/dynamic_thermal_benchmark: dynamic_thermal_benchmark.cu Makefile
+	$(NVCC) $(NVCCFLAGS) $(INCLUDES) -o $@ $< $(LDFLAGS)
+
 main.hip: main.cu
 	hipify-perl main.cu > main.hip
 
@@ -32,5 +35,5 @@ $(PREFIX)/hip-$(NAME)$N: main.hip Makefile ../rocm-metrics/rocm-metrics.hpp
 
 
 clean:
-	rm -f ./$(NAME) ./run_constant_ai ./run_constant_ai_tflops
+	rm -f ./$(NAME) ./run_constant_ai ./run_constant_ai_tflops ./dynamic_thermal_benchmark
 

@@ -1,0 +1,468 @@
+0 852 blocks     4 its      1.250 Fl/B        883 GB/s      1103 GF/s   1875 Mhz   189 W   44°C
+1 852 blocks     4 its      1.250 Fl/B        883 GB/s      1103 GF/s   1875 Mhz   202 W   46°C
+2 852 blocks     4 its      1.250 Fl/B        883 GB/s      1103 GF/s   1875 Mhz   199 W   43°C
+3 852 blocks     4 its      1.250 Fl/B        883 GB/s      1103 GF/s   1875 Mhz   194 W   41°C
+4 852 blocks     4 its      1.250 Fl/B        883 GB/s      1103 GF/s   1875 Mhz   210 W   45°C
+5 852 blocks     4 its      1.250 Fl/B        883 GB/s      1104 GF/s   1875 Mhz   202 W   43°C
+6 852 blocks     4 its      1.250 Fl/B        883 GB/s      1104 GF/s   1875 Mhz   204 W   44°C
+7 852 blocks     4 its      1.250 Fl/B        883 GB/s      1103 GF/s   1875 Mhz   201 W   44°C
+
+0 852 blocks     6 its      1.750 Fl/B        881 GB/s      1542 GF/s   1875 Mhz   190 W   45°C
+1 852 blocks     6 its      1.750 Fl/B        881 GB/s      1542 GF/s   1875 Mhz   203 W   47°C
+2 852 blocks     6 its      1.750 Fl/B        881 GB/s      1543 GF/s   1875 Mhz   201 W   44°C
+3 852 blocks     6 its      1.750 Fl/B        881 GB/s      1542 GF/s   1875 Mhz   195 W   42°C
+4 852 blocks     6 its      1.750 Fl/B        881 GB/s      1542 GF/s   1875 Mhz   212 W   46°C
+5 852 blocks     6 its      1.750 Fl/B        881 GB/s      1543 GF/s   1875 Mhz   204 W   44°C
+6 852 blocks     6 its      1.750 Fl/B        881 GB/s      1543 GF/s   1875 Mhz   205 W   45°C
+7 852 blocks     6 its      1.750 Fl/B        881 GB/s      1542 GF/s   1875 Mhz   203 W   45°C
+
+0 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   190 W   46°C
+1 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   202 W   47°C
+2 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   200 W   45°C
+3 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   194 W   42°C
+4 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   212 W   47°C
+5 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   203 W   45°C
+6 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   204 W   46°C
+7 852 blocks     8 its      2.250 Fl/B        885 GB/s      1991 GF/s   1875 Mhz   202 W   45°C
+
+0 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   192 W   46°C
+1 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   204 W   48°C
+2 852 blocks    10 its      2.750 Fl/B        885 GB/s      2432 GF/s   1875 Mhz   201 W   46°C
+3 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   195 W   43°C
+4 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   213 W   48°C
+5 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   205 W   45°C
+6 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   205 W   46°C
+7 852 blocks    10 its      2.750 Fl/B        884 GB/s      2432 GF/s   1875 Mhz   202 W   46°C
+
+0 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   193 W   47°C
+1 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   206 W   48°C
+2 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   202 W   46°C
+3 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   196 W   43°C
+4 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   215 W   48°C
+5 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   207 W   46°C
+6 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   206 W   47°C
+7 852 blocks    12 its      3.250 Fl/B        884 GB/s      2873 GF/s   1875 Mhz   203 W   46°C
+
+0 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   195 W   47°C
+1 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   208 W   49°C
+2 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   203 W   47°C
+3 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   196 W   44°C
+4 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   216 W   49°C
+5 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   209 W   46°C
+6 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   207 W   47°C
+7 852 blocks    14 its      3.750 Fl/B        883 GB/s      3313 GF/s   1875 Mhz   204 W   47°C
+
+0 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   196 W   48°C
+1 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   210 W   49°C
+2 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   204 W   47°C
+3 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   198 W   44°C
+4 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   218 W   49°C
+5 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   210 W   47°C
+6 852 blocks    16 its      4.250 Fl/B        883 GB/s      3753 GF/s   1875 Mhz   209 W   48°C
+7 852 blocks    16 its      4.250 Fl/B        883 GB/s      3752 GF/s   1875 Mhz   206 W   47°C
+
+0 852 blocks    18 its      4.750 Fl/B        883 GB/s      4192 GF/s   1875 Mhz   197 W   49°C
+1 852 blocks    18 its      4.750 Fl/B        882 GB/s      4191 GF/s   1875 Mhz   212 W   50°C
+2 852 blocks    18 its      4.750 Fl/B        883 GB/s      4192 GF/s   1875 Mhz   206 W   48°C
+3 852 blocks    18 its      4.750 Fl/B        882 GB/s      4192 GF/s   1875 Mhz   200 W   45°C
+4 852 blocks    18 its      4.750 Fl/B        883 GB/s      4192 GF/s   1875 Mhz   220 W   50°C
+5 852 blocks    18 its      4.750 Fl/B        882 GB/s      4192 GF/s   1875 Mhz   211 W   47°C
+6 852 blocks    18 its      4.750 Fl/B        883 GB/s      4192 GF/s   1875 Mhz   211 W   49°C
+7 852 blocks    18 its      4.750 Fl/B        882 GB/s      4192 GF/s   1875 Mhz   207 W   48°C
+
+0 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   198 W   49°C
+1 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   212 W   50°C
+2 852 blocks    20 its      5.250 Fl/B        882 GB/s      4633 GF/s   1875 Mhz   207 W   48°C
+3 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   201 W   45°C
+4 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   221 W   50°C
+5 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   211 W   47°C
+6 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   212 W   49°C
+7 852 blocks    20 its      5.250 Fl/B        882 GB/s      4632 GF/s   1875 Mhz   209 W   48°C
+
+0 852 blocks    22 its      5.750 Fl/B        891 GB/s      5125 GF/s   1875 Mhz   186 W   49°C
+1 852 blocks    22 its      5.750 Fl/B        891 GB/s      5125 GF/s   1875 Mhz   197 W   50°C
+2 852 blocks    22 its      5.750 Fl/B        891 GB/s      5124 GF/s   1875 Mhz   194 W   48°C
+3 852 blocks    22 its      5.750 Fl/B        891 GB/s      5124 GF/s   1875 Mhz   188 W   45°C
+4 852 blocks    22 its      5.750 Fl/B        891 GB/s      5124 GF/s   1875 Mhz   207 W   50°C
+5 852 blocks    22 its      5.750 Fl/B        891 GB/s      5125 GF/s   1875 Mhz   199 W   47°C
+6 852 blocks    22 its      5.750 Fl/B        891 GB/s      5125 GF/s   1875 Mhz   198 W   49°C
+7 852 blocks    22 its      5.750 Fl/B        891 GB/s      5124 GF/s   1875 Mhz   195 W   48°C
+
+0 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   187 W   49°C
+1 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   198 W   50°C
+2 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   195 W   48°C
+3 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   189 W   45°C
+4 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   208 W   50°C
+5 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   200 W   47°C
+6 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   199 W   49°C
+7 852 blocks    24 its      6.250 Fl/B        891 GB/s      5570 GF/s   1875 Mhz   196 W   48°C
+
+0 852 blocks    28 its      7.250 Fl/B        891 GB/s      6461 GF/s   1875 Mhz   189 W   49°C
+1 852 blocks    28 its      7.250 Fl/B        891 GB/s      6460 GF/s   1875 Mhz   202 W   50°C
+2 852 blocks    28 its      7.250 Fl/B        891 GB/s      6460 GF/s   1875 Mhz   198 W   48°C
+3 852 blocks    28 its      7.250 Fl/B        891 GB/s      6460 GF/s   1875 Mhz   192 W   45°C
+4 852 blocks    28 its      7.250 Fl/B        891 GB/s      6460 GF/s   1875 Mhz   210 W   50°C
+5 852 blocks    28 its      7.250 Fl/B        891 GB/s      6461 GF/s   1875 Mhz   201 W   47°C
+6 852 blocks    28 its      7.250 Fl/B        891 GB/s      6461 GF/s   1875 Mhz   203 W   49°C
+7 852 blocks    28 its      7.250 Fl/B        891 GB/s      6461 GF/s   1875 Mhz   200 W   48°C
+
+0 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   191 W   49°C
+1 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   204 W   51°C
+2 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   200 W   48°C
+3 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   194 W   45°C
+4 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   213 W   50°C
+5 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   202 W   47°C
+6 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   205 W   49°C
+7 852 blocks    32 its      8.250 Fl/B        891 GB/s      7351 GF/s   1875 Mhz   203 W   48°C
+
+0 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   195 W   50°C
+1 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   207 W   51°C
+2 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   202 W   49°C
+3 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   196 W   45°C
+4 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   216 W   50°C
+5 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   207 W   48°C
+6 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   206 W   49°C
+7 852 blocks    36 its      9.250 Fl/B        891 GB/s      8241 GF/s   1875 Mhz   204 W   49°C
+
+0 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   198 W   50°C
+1 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   211 W   51°C
+2 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   205 W   49°C
+3 852 blocks    40 its      10.250 Fl/B        891 GB/s      9130 GF/s   1875 Mhz   198 W   46°C
+4 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   219 W   51°C
+5 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   210 W   48°C
+6 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   210 W   50°C
+7 852 blocks    40 its      10.250 Fl/B        891 GB/s      9131 GF/s   1875 Mhz   206 W   49°C
+
+0 852 blocks    44 its      11.250 Fl/B        891 GB/s     10021 GF/s   1875 Mhz   200 W   50°C
+1 852 blocks    44 its      11.250 Fl/B        891 GB/s     10020 GF/s   1875 Mhz   213 W   51°C
+2 852 blocks    44 its      11.250 Fl/B        891 GB/s     10020 GF/s   1875 Mhz   209 W   49°C
+3 852 blocks    44 its      11.250 Fl/B        891 GB/s     10020 GF/s   1875 Mhz   202 W   46°C
+4 852 blocks    44 its      11.250 Fl/B        891 GB/s     10020 GF/s   1875 Mhz   222 W   51°C
+5 852 blocks    44 its      11.250 Fl/B        891 GB/s     10020 GF/s   1875 Mhz   213 W   48°C
+6 852 blocks    44 its      11.250 Fl/B        891 GB/s     10021 GF/s   1875 Mhz   213 W   50°C
+7 852 blocks    44 its      11.250 Fl/B        891 GB/s     10021 GF/s   1875 Mhz   209 W   49°C
+
+0 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   204 W   51°C
+1 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   217 W   52°C
+2 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   214 W   50°C
+3 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   206 W   47°C
+4 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   226 W   52°C
+5 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   216 W   49°C
+6 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   217 W   51°C
+7 852 blocks    48 its      12.250 Fl/B        891 GB/s     10909 GF/s   1875 Mhz   215 W   50°C
+
+0 852 blocks    54 its      13.750 Fl/B        890 GB/s     12243 GF/s   1875 Mhz   209 W   52°C
+1 852 blocks    54 its      13.750 Fl/B        890 GB/s     12242 GF/s   1875 Mhz   222 W   53°C
+2 852 blocks    54 its      13.750 Fl/B        890 GB/s     12243 GF/s   1875 Mhz   220 W   51°C
+3 852 blocks    54 its      13.750 Fl/B        890 GB/s     12242 GF/s   1875 Mhz   212 W   47°C
+4 852 blocks    54 its      13.750 Fl/B        890 GB/s     12242 GF/s   1875 Mhz   232 W   53°C
+5 852 blocks    54 its      13.750 Fl/B        890 GB/s     12242 GF/s   1875 Mhz   222 W   50°C
+6 852 blocks    54 its      13.750 Fl/B        890 GB/s     12243 GF/s   1875 Mhz   222 W   52°C
+7 852 blocks    54 its      13.750 Fl/B        890 GB/s     12242 GF/s   1875 Mhz   219 W   51°C
+
+0 852 blocks    60 its      15.250 Fl/B        890 GB/s     13574 GF/s   1875 Mhz   216 W   52°C
+1 852 blocks    60 its      15.250 Fl/B        890 GB/s     13574 GF/s   1875 Mhz   230 W   54°C
+2 852 blocks    60 its      15.250 Fl/B        890 GB/s     13573 GF/s   1875 Mhz   227 W   51°C
+3 852 blocks    60 its      15.250 Fl/B        890 GB/s     13573 GF/s   1875 Mhz   220 W   48°C
+4 852 blocks    60 its      15.250 Fl/B        890 GB/s     13574 GF/s   1875 Mhz   241 W   53°C
+5 852 blocks    60 its      15.250 Fl/B        890 GB/s     13574 GF/s   1875 Mhz   230 W   50°C
+6 852 blocks    60 its      15.250 Fl/B        890 GB/s     13574 GF/s   1875 Mhz   230 W   52°C
+7 852 blocks    60 its      15.250 Fl/B        890 GB/s     13574 GF/s   1875 Mhz   226 W   51°C
+
+0 852 blocks    66 its      16.750 Fl/B        890 GB/s     14905 GF/s   1875 Mhz   220 W   53°C
+1 852 blocks    66 its      16.750 Fl/B        890 GB/s     14904 GF/s   1875 Mhz   236 W   54°C
+2 852 blocks    66 its      16.750 Fl/B        890 GB/s     14904 GF/s   1875 Mhz   232 W   52°C
+3 852 blocks    66 its      16.750 Fl/B        890 GB/s     14904 GF/s   1875 Mhz   224 W   48°C
+4 852 blocks    66 its      16.750 Fl/B        890 GB/s     14904 GF/s   1875 Mhz   246 W   53°C
+5 852 blocks    66 its      16.750 Fl/B        890 GB/s     14904 GF/s   1875 Mhz   236 W   51°C
+6 852 blocks    66 its      16.750 Fl/B        890 GB/s     14905 GF/s   1875 Mhz   235 W   52°C
+7 852 blocks    66 its      16.750 Fl/B        890 GB/s     14904 GF/s   1875 Mhz   231 W   52°C
+
+0 852 blocks    72 its      18.250 Fl/B        889 GB/s     16233 GF/s   1875 Mhz   225 W   53°C
+1 852 blocks    72 its      18.250 Fl/B        889 GB/s     16232 GF/s   1875 Mhz   240 W   54°C
+2 852 blocks    72 its      18.250 Fl/B        889 GB/s     16230 GF/s   1875 Mhz   237 W   52°C
+3 852 blocks    72 its      18.250 Fl/B        889 GB/s     16231 GF/s   1875 Mhz   228 W   48°C
+4 852 blocks    72 its      18.250 Fl/B        889 GB/s     16231 GF/s   1875 Mhz   249 W   54°C
+5 852 blocks    72 its      18.250 Fl/B        889 GB/s     16231 GF/s   1875 Mhz   241 W   51°C
+6 852 blocks    72 its      18.250 Fl/B        889 GB/s     16232 GF/s   1875 Mhz   240 W   53°C
+7 852 blocks    72 its      18.250 Fl/B        889 GB/s     16231 GF/s   1875 Mhz   235 W   52°C
+
+0 852 blocks    80 its      20.250 Fl/B        889 GB/s     17999 GF/s   1875 Mhz   231 W   54°C
+1 852 blocks    80 its      20.250 Fl/B        889 GB/s     17999 GF/s   1875 Mhz   245 W   55°C
+2 852 blocks    80 its      20.250 Fl/B        889 GB/s     17999 GF/s   1875 Mhz   243 W   53°C
+3 852 blocks    80 its      20.250 Fl/B        889 GB/s     17998 GF/s   1875 Mhz   234 W   49°C
+4 852 blocks    80 its      20.250 Fl/B        889 GB/s     17998 GF/s   1875 Mhz   254 W   54°C
+5 852 blocks    80 its      20.250 Fl/B        889 GB/s     17999 GF/s   1875 Mhz   247 W   52°C
+6 852 blocks    80 its      20.250 Fl/B        889 GB/s     17998 GF/s   1875 Mhz   244 W   53°C
+7 852 blocks    80 its      20.250 Fl/B        889 GB/s     17998 GF/s   1875 Mhz   241 W   53°C
+
+0 852 blocks    88 its      22.250 Fl/B        888 GB/s     19762 GF/s   1875 Mhz   235 W   54°C
+1 852 blocks    88 its      22.250 Fl/B        888 GB/s     19763 GF/s   1875 Mhz   250 W   55°C
+2 852 blocks    88 its      22.250 Fl/B        888 GB/s     19763 GF/s   1875 Mhz   248 W   53°C
+3 852 blocks    88 its      22.250 Fl/B        888 GB/s     19761 GF/s   1875 Mhz   239 W   49°C
+4 852 blocks    88 its      22.250 Fl/B        888 GB/s     19761 GF/s   1875 Mhz   260 W   55°C
+5 852 blocks    88 its      22.250 Fl/B        888 GB/s     19763 GF/s   1875 Mhz   250 W   52°C
+6 852 blocks    88 its      22.250 Fl/B        888 GB/s     19762 GF/s   1875 Mhz   250 W   54°C
+7 852 blocks    88 its      22.250 Fl/B        888 GB/s     19763 GF/s   1875 Mhz   247 W   53°C
+
+0 852 blocks    96 its      24.250 Fl/B        887 GB/s     21522 GF/s   1875 Mhz   238 W   55°C
+1 852 blocks    96 its      24.250 Fl/B        887 GB/s     21521 GF/s   1875 Mhz   255 W   56°C
+2 852 blocks    96 its      24.250 Fl/B        888 GB/s     21524 GF/s   1875 Mhz   252 W   54°C
+3 852 blocks    96 its      24.250 Fl/B        888 GB/s     21523 GF/s   1875 Mhz   244 W   50°C
+4 852 blocks    96 its      24.250 Fl/B        887 GB/s     21522 GF/s   1875 Mhz   264 W   55°C
+5 852 blocks    96 its      24.250 Fl/B        887 GB/s     21521 GF/s   1875 Mhz   256 W   53°C
+6 852 blocks    96 its      24.250 Fl/B        888 GB/s     21522 GF/s   1875 Mhz   255 W   55°C
+7 852 blocks    96 its      24.250 Fl/B        887 GB/s     21522 GF/s   1875 Mhz   250 W   54°C
+
+0 852 blocks   106 its      26.750 Fl/B        887 GB/s     23716 GF/s   1875 Mhz   245 W   55°C
+1 852 blocks   106 its      26.750 Fl/B        886 GB/s     23712 GF/s   1875 Mhz   260 W   57°C
+2 852 blocks   106 its      26.750 Fl/B        887 GB/s     23714 GF/s   1875 Mhz   257 W   54°C
+3 852 blocks   106 its      26.750 Fl/B        886 GB/s     23714 GF/s   1875 Mhz   250 W   50°C
+4 852 blocks   106 its      26.750 Fl/B        886 GB/s     23712 GF/s   1875 Mhz   269 W   56°C
+5 852 blocks   106 its      26.750 Fl/B        886 GB/s     23712 GF/s   1875 Mhz   263 W   53°C
+6 852 blocks   106 its      26.750 Fl/B        886 GB/s     23714 GF/s   1875 Mhz   261 W   55°C
+7 852 blocks   106 its      26.750 Fl/B        886 GB/s     23712 GF/s   1875 Mhz   256 W   54°C
+
+0 852 blocks   116 its      29.250 Fl/B        885 GB/s     25898 GF/s   1875 Mhz   252 W   56°C
+1 852 blocks   116 its      29.250 Fl/B        886 GB/s     25901 GF/s   1875 Mhz   265 W   57°C
+2 852 blocks   116 its      29.250 Fl/B        885 GB/s     25899 GF/s   1875 Mhz   262 W   55°C
+3 852 blocks   116 its      29.250 Fl/B        885 GB/s     25897 GF/s   1875 Mhz   253 W   51°C
+4 852 blocks   116 its      29.250 Fl/B        885 GB/s     25896 GF/s   1875 Mhz   274 W   57°C
+5 852 blocks   116 its      29.250 Fl/B        885 GB/s     25899 GF/s   1875 Mhz   268 W   54°C
+6 852 blocks   116 its      29.250 Fl/B        885 GB/s     25897 GF/s   1875 Mhz   265 W   56°C
+7 852 blocks   116 its      29.250 Fl/B        885 GB/s     25897 GF/s   1875 Mhz   262 W   55°C
+
+0 852 blocks   126 its      31.750 Fl/B        884 GB/s     28057 GF/s   1875 Mhz   255 W   57°C
+1 852 blocks   126 its      31.750 Fl/B        884 GB/s     28058 GF/s   1875 Mhz   271 W   58°C
+2 852 blocks   126 its      31.750 Fl/B        884 GB/s     28055 GF/s   1875 Mhz   268 W   56°C
+3 852 blocks   126 its      31.750 Fl/B        884 GB/s     28054 GF/s   1875 Mhz   259 W   52°C
+4 852 blocks   126 its      31.750 Fl/B        884 GB/s     28052 GF/s   1875 Mhz   280 W   58°C
+5 852 blocks   126 its      31.750 Fl/B        884 GB/s     28055 GF/s   1875 Mhz   273 W   55°C
+6 852 blocks   126 its      31.750 Fl/B        884 GB/s     28056 GF/s   1875 Mhz   270 W   57°C
+7 852 blocks   126 its      31.750 Fl/B        884 GB/s     28054 GF/s   1875 Mhz   267 W   56°C
+
+0 852 blocks   138 its      34.750 Fl/B        881 GB/s     30601 GF/s   1875 Mhz   266 W   58°C
+1 852 blocks   138 its      34.750 Fl/B        881 GB/s     30606 GF/s   1875 Mhz   280 W   60°C
+2 852 blocks   138 its      34.750 Fl/B        881 GB/s     30604 GF/s   1875 Mhz   276 W   57°C
+3 852 blocks   138 its      34.750 Fl/B        881 GB/s     30607 GF/s   1875 Mhz   267 W   53°C
+4 852 blocks   138 its      34.750 Fl/B        881 GB/s     30604 GF/s   1875 Mhz   289 W   59°C
+5 852 blocks   138 its      34.750 Fl/B        881 GB/s     30608 GF/s   1875 Mhz   282 W   56°C
+6 852 blocks   138 its      34.750 Fl/B        881 GB/s     30607 GF/s   1875 Mhz   279 W   58°C
+7 852 blocks   138 its      34.750 Fl/B        881 GB/s     30605 GF/s   1875 Mhz   275 W   57°C
+
+0 852 blocks   150 its      37.750 Fl/B        877 GB/s     33124 GF/s   1875 Mhz   273 W   59°C
+1 852 blocks   150 its      37.750 Fl/B        877 GB/s     33124 GF/s   1875 Mhz   287 W   61°C
+2 852 blocks   150 its      37.750 Fl/B        877 GB/s     33116 GF/s   1875 Mhz   285 W   58°C
+3 852 blocks   150 its      37.750 Fl/B        877 GB/s     33120 GF/s   1875 Mhz   275 W   54°C
+4 852 blocks   150 its      37.750 Fl/B        877 GB/s     33119 GF/s   1875 Mhz   297 W   60°C
+5 852 blocks   150 its      37.750 Fl/B        877 GB/s     33118 GF/s   1875 Mhz   290 W   57°C
+6 852 blocks   150 its      37.750 Fl/B        877 GB/s     33125 GF/s   1875 Mhz   286 W   59°C
+7 852 blocks   150 its      37.750 Fl/B        877 GB/s     33117 GF/s   1875 Mhz   283 W   58°C
+
+0 852 blocks   164 its      41.250 Fl/B        872 GB/s     35975 GF/s   1875 Mhz   279 W   60°C
+1 852 blocks   164 its      41.250 Fl/B        872 GB/s     35980 GF/s   1875 Mhz   296 W   62°C
+2 852 blocks   164 its      41.250 Fl/B        872 GB/s     35976 GF/s   1875 Mhz   293 W   59°C
+3 852 blocks   164 its      41.250 Fl/B        872 GB/s     35973 GF/s   1875 Mhz   282 W   55°C
+4 852 blocks   164 its      41.250 Fl/B        839 GB/s     34623 GF/s   1620 Mhz   300 W   61°C
+5 852 blocks   164 its      41.250 Fl/B        872 GB/s     35973 GF/s   1875 Mhz   298 W   58°C
+6 852 blocks   164 its      41.250 Fl/B        872 GB/s     35975 GF/s   1875 Mhz   295 W   60°C
+7 852 blocks   164 its      41.250 Fl/B        872 GB/s     35973 GF/s   1875 Mhz   291 W   59°C
+
+0 852 blocks   178 its      44.750 Fl/B        863 GB/s     38639 GF/s   1875 Mhz   289 W   62°C
+1 852 blocks   178 its      44.750 Fl/B        827 GB/s     36986 GF/s   1650 Mhz   300 W   63°C
+2 852 blocks   178 its      44.750 Fl/B        859 GB/s     38424 GF/s   1830 Mhz   300 W   61°C
+3 852 blocks   178 its      44.750 Fl/B        864 GB/s     38646 GF/s   1875 Mhz   290 W   56°C
+4 852 blocks   178 its      44.750 Fl/B        782 GB/s     34974 GF/s   1560 Mhz   300 W   62°C
+5 852 blocks   178 its      44.750 Fl/B        822 GB/s     36794 GF/s   1650 Mhz   300 W   59°C
+6 852 blocks   178 its      44.750 Fl/B        853 GB/s     38186 GF/s   1800 Mhz   300 W   62°C
+7 852 blocks   178 its      44.750 Fl/B        864 GB/s     38644 GF/s   1875 Mhz   299 W   61°C
+
+0 852 blocks   194 its      48.750 Fl/B        843 GB/s     41085 GF/s   1875 Mhz   293 W   63°C
+1 852 blocks   194 its      48.750 Fl/B        776 GB/s     37813 GF/s   1680 Mhz   300 W   64°C
+2 852 blocks   194 its      48.750 Fl/B        795 GB/s     38765 GF/s   1725 Mhz   300 W   61°C
+3 852 blocks   194 its      48.750 Fl/B        843 GB/s     41078 GF/s   1875 Mhz   294 W   56°C
+4 852 blocks   194 its      48.750 Fl/B        732 GB/s     35707 GF/s   1575 Mhz   300 W   62°C
+5 852 blocks   194 its      48.750 Fl/B        769 GB/s     37512 GF/s   1665 Mhz   300 W   59°C
+6 852 blocks   194 its      48.750 Fl/B        788 GB/s     38410 GF/s   1710 Mhz   300 W   62°C
+7 852 blocks   194 its      48.750 Fl/B        807 GB/s     39321 GF/s   1755 Mhz   300 W   61°C
+
+0 852 blocks   212 its      53.250 Fl/B        793 GB/s     42246 GF/s   1875 Mhz   297 W   63°C
+1 852 blocks   212 its      53.250 Fl/B        732 GB/s     38986 GF/s   1710 Mhz   300 W   64°C
+2 852 blocks   212 its      53.250 Fl/B        750 GB/s     39944 GF/s   1755 Mhz   300 W   61°C
+3 852 blocks   212 its      53.250 Fl/B        794 GB/s     42255 GF/s   1875 Mhz   299 W   56°C
+4 852 blocks   212 its      53.250 Fl/B        694 GB/s     36964 GF/s   1605 Mhz   300 W   63°C
+5 852 blocks   212 its      53.250 Fl/B        728 GB/s     38751 GF/s   1710 Mhz   300 W   60°C
+6 852 blocks   212 its      53.250 Fl/B        744 GB/s     39596 GF/s   1740 Mhz   300 W   62°C
+7 852 blocks   212 its      53.250 Fl/B        761 GB/s     40531 GF/s   1785 Mhz   300 W   61°C
+
+0 852 blocks   230 its      57.750 Fl/B        734 GB/s     42392 GF/s   1875 Mhz   296 W   63°C
+1 852 blocks   230 its      57.750 Fl/B        682 GB/s     39394 GF/s   1725 Mhz   300 W   64°C
+2 852 blocks   230 its      57.750 Fl/B        700 GB/s     40443 GF/s   1785 Mhz   300 W   61°C
+3 852 blocks   230 its      57.750 Fl/B        734 GB/s     42392 GF/s   1875 Mhz   297 W   57°C
+4 852 blocks   230 its      57.750 Fl/B        647 GB/s     37362 GF/s   1635 Mhz   300 W   63°C
+5 852 blocks   230 its      57.750 Fl/B        678 GB/s     39182 GF/s   1710 Mhz   300 W   60°C
+6 852 blocks   230 its      57.750 Fl/B        694 GB/s     40107 GF/s   1770 Mhz   300 W   63°C
+7 852 blocks   230 its      57.750 Fl/B        708 GB/s     40914 GF/s   1800 Mhz   300 W   62°C
+
+0 852 blocks   250 its      62.750 Fl/B        681 GB/s     42730 GF/s   1875 Mhz   292 W   63°C
+1 852 blocks   250 its      62.750 Fl/B        642 GB/s     40291 GF/s   1755 Mhz   300 W   65°C
+2 852 blocks   250 its      62.750 Fl/B        658 GB/s     41274 GF/s   1800 Mhz   300 W   62°C
+3 852 blocks   250 its      62.750 Fl/B        681 GB/s     42730 GF/s   1875 Mhz   294 W   57°C
+4 852 blocks   250 its      62.750 Fl/B        608 GB/s     38133 GF/s   1665 Mhz   300 W   63°C
+5 852 blocks   250 its      62.750 Fl/B        639 GB/s     40109 GF/s   1755 Mhz   300 W   60°C
+6 852 blocks   250 its      62.750 Fl/B        653 GB/s     40983 GF/s   1800 Mhz   300 W   63°C
+7 852 blocks   250 its      62.750 Fl/B        665 GB/s     41757 GF/s   1830 Mhz   300 W   62°C
+
+0 852 blocks   272 its      68.250 Fl/B        634 GB/s     43262 GF/s   1875 Mhz   288 W   63°C
+1 852 blocks   272 its      68.250 Fl/B        611 GB/s     41727 GF/s   1800 Mhz   300 W   65°C
+2 852 blocks   272 its      68.250 Fl/B        626 GB/s     42699 GF/s   1845 Mhz   300 W   62°C
+3 852 blocks   272 its      68.250 Fl/B        634 GB/s     43261 GF/s   1875 Mhz   290 W   57°C
+4 852 blocks   272 its      68.250 Fl/B        579 GB/s     39532 GF/s   1710 Mhz   300 W   64°C
+5 852 blocks   272 its      68.250 Fl/B        608 GB/s     41499 GF/s   1800 Mhz   300 W   61°C
+6 852 blocks   272 its      68.250 Fl/B        622 GB/s     42446 GF/s   1845 Mhz   300 W   63°C
+7 852 blocks   272 its      68.250 Fl/B        632 GB/s     43152 GF/s   1875 Mhz   300 W   62°C
+
+0 852 blocks   296 its      74.250 Fl/B        585 GB/s     43417 GF/s   1875 Mhz   284 W   63°C
+1 852 blocks   296 its      74.250 Fl/B        577 GB/s     42815 GF/s   1845 Mhz   300 W   65°C
+2 852 blocks   296 its      74.250 Fl/B        585 GB/s     43417 GF/s   1875 Mhz   298 W   62°C
+3 852 blocks   296 its      74.250 Fl/B        585 GB/s     43414 GF/s   1875 Mhz   286 W   57°C
+4 852 blocks   296 its      74.250 Fl/B        547 GB/s     40583 GF/s   1740 Mhz   300 W   64°C
+5 852 blocks   296 its      74.250 Fl/B        573 GB/s     42554 GF/s   1845 Mhz   300 W   61°C
+6 852 blocks   296 its      74.250 Fl/B        585 GB/s     43410 GF/s   1875 Mhz   298 W   64°C
+7 852 blocks   296 its      74.250 Fl/B        585 GB/s     43410 GF/s   1875 Mhz   295 W   62°C
+
+0 852 blocks   322 its      80.750 Fl/B        537 GB/s     43352 GF/s   1875 Mhz   284 W   64°C
+1 852 blocks   322 its      80.750 Fl/B        530 GB/s     42794 GF/s   1845 Mhz   300 W   66°C
+2 852 blocks   322 its      80.750 Fl/B        537 GB/s     43357 GF/s   1875 Mhz   298 W   63°C
+3 852 blocks   322 its      80.750 Fl/B        537 GB/s     43346 GF/s   1875 Mhz   285 W   57°C
+4 852 blocks   322 its      80.750 Fl/B        501 GB/s     40487 GF/s   1740 Mhz   300 W   64°C
+5 852 blocks   322 its      80.750 Fl/B        529 GB/s     42682 GF/s   1845 Mhz   300 W   61°C
+6 852 blocks   322 its      80.750 Fl/B        537 GB/s     43350 GF/s   1875 Mhz   298 W   64°C
+7 852 blocks   322 its      80.750 Fl/B        537 GB/s     43352 GF/s   1875 Mhz   295 W   63°C
+
+0 852 blocks   350 its      87.750 Fl/B        495 GB/s     43465 GF/s   1875 Mhz   280 W   64°C
+1 852 blocks   350 its      87.750 Fl/B        495 GB/s     43471 GF/s   1875 Mhz   298 W   66°C
+2 852 blocks   350 its      87.750 Fl/B        495 GB/s     43464 GF/s   1875 Mhz   293 W   63°C
+3 852 blocks   350 its      87.750 Fl/B        495 GB/s     43446 GF/s   1875 Mhz   281 W   57°C
+4 852 blocks   350 its      87.750 Fl/B        475 GB/s     41657 GF/s   1785 Mhz   300 W   65°C
+5 852 blocks   350 its      87.750 Fl/B        495 GB/s     43474 GF/s   1875 Mhz   298 W   61°C
+6 852 blocks   350 its      87.750 Fl/B        495 GB/s     43462 GF/s   1875 Mhz   294 W   64°C
+7 852 blocks   350 its      87.750 Fl/B        495 GB/s     43470 GF/s   1875 Mhz   288 W   63°C
+
+0 852 blocks   380 its      95.250 Fl/B        458 GB/s     43650 GF/s   1875 Mhz   276 W   64°C
+1 852 blocks   380 its      95.250 Fl/B        458 GB/s     43659 GF/s   1875 Mhz   295 W   66°C
+2 852 blocks   380 its      95.250 Fl/B        458 GB/s     43650 GF/s   1875 Mhz   290 W   63°C
+3 852 blocks   380 its      95.250 Fl/B        458 GB/s     43645 GF/s   1875 Mhz   278 W   57°C
+4 852 blocks   380 its      95.250 Fl/B        447 GB/s     42549 GF/s   1815 Mhz   300 W   65°C
+5 852 blocks   380 its      95.250 Fl/B        458 GB/s     43648 GF/s   1875 Mhz   293 W   61°C
+6 852 blocks   380 its      95.250 Fl/B        458 GB/s     43645 GF/s   1875 Mhz   290 W   64°C
+7 852 blocks   380 its      95.250 Fl/B        458 GB/s     43650 GF/s   1875 Mhz   286 W   63°C
+
+0 852 blocks   412 its      103.250 Fl/B        426 GB/s     43956 GF/s   1875 Mhz   274 W   64°C
+1 852 blocks   412 its      103.250 Fl/B        426 GB/s     43946 GF/s   1875 Mhz   292 W   66°C
+2 852 blocks   412 its      103.250 Fl/B        426 GB/s     43954 GF/s   1875 Mhz   288 W   63°C
+3 852 blocks   412 its      103.250 Fl/B        426 GB/s     43950 GF/s   1875 Mhz   276 W   57°C
+4 852 blocks   412 its      103.250 Fl/B        420 GB/s     43371 GF/s   1845 Mhz   300 W   65°C
+5 852 blocks   412 its      103.250 Fl/B        426 GB/s     43956 GF/s   1875 Mhz   290 W   61°C
+6 852 blocks   412 its      103.250 Fl/B        426 GB/s     43944 GF/s   1875 Mhz   286 W   64°C
+7 852 blocks   412 its      103.250 Fl/B        426 GB/s     43951 GF/s   1875 Mhz   283 W   63°C
+
+0 852 blocks   448 its      112.250 Fl/B        391 GB/s     43837 GF/s   1875 Mhz   273 W   65°C
+1 852 blocks   448 its      112.250 Fl/B        391 GB/s     43845 GF/s   1875 Mhz   292 W   67°C
+2 852 blocks   448 its      112.250 Fl/B        390 GB/s     43830 GF/s   1875 Mhz   287 W   63°C
+3 852 blocks   448 its      112.250 Fl/B        391 GB/s     43835 GF/s   1875 Mhz   275 W   58°C
+4 852 blocks   448 its      112.250 Fl/B        387 GB/s     43411 GF/s   1860 Mhz   300 W   66°C
+5 852 blocks   448 its      112.250 Fl/B        390 GB/s     43832 GF/s   1875 Mhz   289 W   62°C
+6 852 blocks   448 its      112.250 Fl/B        390 GB/s     43832 GF/s   1875 Mhz   285 W   65°C
+7 852 blocks   448 its      112.250 Fl/B        390 GB/s     43830 GF/s   1875 Mhz   283 W   64°C
+
+0 852 blocks   486 its      121.750 Fl/B        362 GB/s     44119 GF/s   1875 Mhz   269 W   65°C
+1 852 blocks   486 its      121.750 Fl/B        362 GB/s     44125 GF/s   1875 Mhz   286 W   67°C
+2 852 blocks   486 its      121.750 Fl/B        362 GB/s     44126 GF/s   1875 Mhz   280 W   63°C
+3 852 blocks   486 its      121.750 Fl/B        362 GB/s     44120 GF/s   1875 Mhz   269 W   58°C
+4 852 blocks   486 its      121.750 Fl/B        362 GB/s     44126 GF/s   1875 Mhz   295 W   65°C
+5 852 blocks   486 its      121.750 Fl/B        362 GB/s     44114 GF/s   1875 Mhz   283 W   61°C
+6 852 blocks   486 its      121.750 Fl/B        362 GB/s     44117 GF/s   1875 Mhz   281 W   64°C
+7 852 blocks   486 its      121.750 Fl/B        362 GB/s     44119 GF/s   1875 Mhz   277 W   63°C
+
+0 852 blocks   528 its      132.250 Fl/B        336 GB/s     44404 GF/s   1875 Mhz   267 W   65°C
+1 852 blocks   528 its      132.250 Fl/B        336 GB/s     44421 GF/s   1875 Mhz   284 W   67°C
+2 852 blocks   528 its      132.250 Fl/B        336 GB/s     44416 GF/s   1875 Mhz   278 W   63°C
+3 852 blocks   528 its      132.250 Fl/B        336 GB/s     44412 GF/s   1875 Mhz   267 W   58°C
+4 852 blocks   528 its      132.250 Fl/B        336 GB/s     44421 GF/s   1875 Mhz   293 W   65°C
+5 852 blocks   528 its      132.250 Fl/B        336 GB/s     44409 GF/s   1875 Mhz   281 W   61°C
+6 852 blocks   528 its      132.250 Fl/B        336 GB/s     44412 GF/s   1875 Mhz   280 W   64°C
+7 852 blocks   528 its      132.250 Fl/B        336 GB/s     44411 GF/s   1875 Mhz   275 W   63°C
+
+0 852 blocks   574 its      143.750 Fl/B        308 GB/s     44215 GF/s   1875 Mhz   262 W   65°C
+1 852 blocks   574 its      143.750 Fl/B        308 GB/s     44221 GF/s   1875 Mhz   280 W   67°C
+2 852 blocks   574 its      143.750 Fl/B        308 GB/s     44221 GF/s   1875 Mhz   273 W   63°C
+3 852 blocks   574 its      143.750 Fl/B        308 GB/s     44215 GF/s   1875 Mhz   262 W   58°C
+4 852 blocks   574 its      143.750 Fl/B        308 GB/s     44222 GF/s   1875 Mhz   290 W   65°C
+5 852 blocks   574 its      143.750 Fl/B        308 GB/s     44208 GF/s   1875 Mhz   277 W   61°C
+6 852 blocks   574 its      143.750 Fl/B        308 GB/s     44213 GF/s   1875 Mhz   276 W   64°C
+7 852 blocks   574 its      143.750 Fl/B        308 GB/s     44234 GF/s   1875 Mhz   271 W   63°C
+
+0 852 blocks   622 its      155.750 Fl/B        286 GB/s     44509 GF/s   1875 Mhz   260 W   64°C
+1 852 blocks   622 its      155.750 Fl/B        286 GB/s     44508 GF/s   1875 Mhz   278 W   66°C
+2 852 blocks   622 its      155.750 Fl/B        286 GB/s     44505 GF/s   1875 Mhz   270 W   63°C
+3 852 blocks   622 its      155.750 Fl/B        286 GB/s     44508 GF/s   1875 Mhz   260 W   57°C
+4 852 blocks   622 its      155.750 Fl/B        286 GB/s     44502 GF/s   1875 Mhz   287 W   65°C
+5 852 blocks   622 its      155.750 Fl/B        286 GB/s     44502 GF/s   1875 Mhz   274 W   61°C
+6 852 blocks   622 its      155.750 Fl/B        286 GB/s     44502 GF/s   1875 Mhz   273 W   64°C
+7 852 blocks   622 its      155.750 Fl/B        286 GB/s     44497 GF/s   1875 Mhz   269 W   63°C
+
+0 852 blocks   674 its      168.750 Fl/B        263 GB/s     44317 GF/s   1875 Mhz   255 W   64°C
+1 852 blocks   674 its      168.750 Fl/B        263 GB/s     44328 GF/s   1875 Mhz   274 W   66°C
+2 852 blocks   674 its      168.750 Fl/B        263 GB/s     44321 GF/s   1875 Mhz   266 W   62°C
+3 852 blocks   674 its      168.750 Fl/B        263 GB/s     44322 GF/s   1875 Mhz   256 W   57°C
+4 852 blocks   674 its      168.750 Fl/B        263 GB/s     44326 GF/s   1875 Mhz   282 W   65°C
+5 852 blocks   674 its      168.750 Fl/B        263 GB/s     44320 GF/s   1875 Mhz   269 W   60°C
+6 852 blocks   674 its      168.750 Fl/B        263 GB/s     44314 GF/s   1875 Mhz   267 W   64°C
+7 852 blocks   674 its      168.750 Fl/B        263 GB/s     44323 GF/s   1875 Mhz   266 W   63°C
+
+0 852 blocks   732 its      183.250 Fl/B        244 GB/s     44709 GF/s   1875 Mhz   255 W   64°C
+1 852 blocks   732 its      183.250 Fl/B        244 GB/s     44704 GF/s   1875 Mhz   272 W   66°C
+2 852 blocks   732 its      183.250 Fl/B        244 GB/s     44706 GF/s   1875 Mhz   264 W   62°C
+3 852 blocks   732 its      183.250 Fl/B        244 GB/s     44700 GF/s   1875 Mhz   254 W   57°C
+4 852 blocks   732 its      183.250 Fl/B        244 GB/s     44709 GF/s   1875 Mhz   281 W   64°C
+5 852 blocks   732 its      183.250 Fl/B        244 GB/s     44700 GF/s   1875 Mhz   268 W   60°C
+6 852 blocks   732 its      183.250 Fl/B        244 GB/s     44718 GF/s   1875 Mhz   266 W   64°C
+7 852 blocks   732 its      183.250 Fl/B        244 GB/s     44703 GF/s   1875 Mhz   264 W   63°C
+
+0 852 blocks   794 its      198.750 Fl/B        224 GB/s     44431 GF/s   1875 Mhz   250 W   64°C
+1 852 blocks   794 its      198.750 Fl/B        223 GB/s     44419 GF/s   1875 Mhz   267 W   66°C
+2 852 blocks   794 its      198.750 Fl/B        224 GB/s     44443 GF/s   1875 Mhz   260 W   62°C
+3 852 blocks   794 its      198.750 Fl/B        224 GB/s     44432 GF/s   1875 Mhz   251 W   57°C
+4 852 blocks   794 its      198.750 Fl/B        224 GB/s     44425 GF/s   1875 Mhz   275 W   64°C
+5 852 blocks   794 its      198.750 Fl/B        224 GB/s     44440 GF/s   1875 Mhz   265 W   60°C
+6 852 blocks   794 its      198.750 Fl/B        224 GB/s     44448 GF/s   1875 Mhz   262 W   63°C
+7 852 blocks   794 its      198.750 Fl/B        224 GB/s     44468 GF/s   1875 Mhz   259 W   62°C
+
+0 852 blocks   862 its      215.750 Fl/B        208 GB/s     44780 GF/s   1875 Mhz   247 W   63°C
+1 852 blocks   862 its      215.750 Fl/B        208 GB/s     44785 GF/s   1875 Mhz   262 W   65°C
+2 852 blocks   862 its      215.750 Fl/B        207 GB/s     44765 GF/s   1875 Mhz   256 W   62°C
+3 852 blocks   862 its      215.750 Fl/B        208 GB/s     44781 GF/s   1875 Mhz   249 W   57°C
+4 852 blocks   862 its      215.750 Fl/B        208 GB/s     44782 GF/s   1875 Mhz   272 W   64°C
+5 852 blocks   862 its      215.750 Fl/B        208 GB/s     44770 GF/s   1875 Mhz   260 W   60°C
+6 852 blocks   862 its      215.750 Fl/B        208 GB/s     44776 GF/s   1875 Mhz   259 W   63°C
+7 852 blocks   862 its      215.750 Fl/B        208 GB/s     44774 GF/s   1875 Mhz   254 W   62°C
+
+0 852 blocks   934 its      233.750 Fl/B        192 GB/s     44825 GF/s   1875 Mhz   247 W   63°C
+1 852 blocks   934 its      233.750 Fl/B        192 GB/s     44830 GF/s   1875 Mhz   262 W   65°C
+2 852 blocks   934 its      233.750 Fl/B        192 GB/s     44805 GF/s   1875 Mhz   255 W   61°C
+3 852 blocks   934 its      233.750 Fl/B        192 GB/s     44817 GF/s   1875 Mhz   248 W   56°C
+4 852 blocks   934 its      233.750 Fl/B        192 GB/s     44823 GF/s   1875 Mhz   271 W   64°C
+5 852 blocks   934 its      233.750 Fl/B        192 GB/s     44814 GF/s   1875 Mhz   260 W   60°C
+6 852 blocks   934 its      233.750 Fl/B        192 GB/s     44825 GF/s   1875 Mhz   259 W   63°C
+7 852 blocks   934 its      233.750 Fl/B        192 GB/s     44813 GF/s   1875 Mhz   254 W   62°C
+
+0 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44901 GF/s   1875 Mhz   245 W   64°C
+1 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44901 GF/s   1875 Mhz   261 W   66°C
+2 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44906 GF/s   1875 Mhz   252 W   62°C
+3 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44908 GF/s   1875 Mhz   245 W   57°C
+4 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44908 GF/s   1875 Mhz   269 W   64°C
+5 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44901 GF/s   1875 Mhz   257 W   60°C
+6 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44897 GF/s   1875 Mhz   257 W   63°C
+7 852 blocks   1012 its      253.250 Fl/B        177 GB/s     44895 GF/s   1875 Mhz   252 W   62°C
+
