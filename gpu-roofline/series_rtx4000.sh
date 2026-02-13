@@ -36,7 +36,7 @@ echo "-- Finished Building --"
 if [ -n "$2" ]; then
     output_file="$2"
 else
-    output_file="Tesla-T4.txt"
+    output_file="rtxpro4000-2700.txt"
 fi
 
 > "$output_file"
